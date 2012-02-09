@@ -1,4 +1,4 @@
-## Icon backlog:
+These symbols need to be added to Maki.
 
 ### Education
     
