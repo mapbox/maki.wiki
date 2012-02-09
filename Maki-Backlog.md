@@ -1,4 +1,4 @@
-Here is the Maki backlog. These symbols need to be added to Maki.
+These symbols need to be added to Maki.
 
 ### Education
     
