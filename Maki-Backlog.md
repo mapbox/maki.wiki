@@ -38,23 +38,19 @@ These symbols need to be added to Maki.
 ### Commercial
     
 - amenity='bbq'   
-- amenity='biergarten'   
 - amenity='drinking_water'   
 - amenity='food_court   
-- amenity='pub'   
 - amenity='restaurant' (Eastern)
 - amenity='ice_cream'    
 
 ### Art/Culture
 
 - amenity='architect_office'   
-- amenity='arts_centre'   
 - amenity='community_centre'   
 - amenity='fountain'   
 - amenity='nightclub'   
 - amenity='stripclub'   
 - amenity='studio'   
-- amenity='theatre'   
 
 ### Public Buildings
 
@@ -65,7 +61,6 @@ These symbols need to be added to Maki.
 - amenity='place_of_worship' religion='hindu'
 - amenity='place_of_worship' religion='sikhism'   
 - amenity='public_building'   
-- amenity='shelter'   
 
 ### Public Facilities
     
@@ -83,7 +78,6 @@ These symbols need to be added to Maki.
     
 - tourism='alpin_hut'   
 - tourism='attraction'   
-- tourism='artwork'   
 - tourism='caravan_site'   
 - tourism='chalet'   
 - tourism='guest_house'   
