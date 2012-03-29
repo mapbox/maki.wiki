@@ -24,6 +24,9 @@ These symbols need to be added to Maki.
 - amenity='grit_bin'   
 - amenity='taxi'   
 - parking lot (Latin America)
+- Boat Ramp (leisure=slipway)
+- barrier=toll_booth
+- tunnel
 
 ### Financial
     
@@ -41,7 +44,8 @@ These symbols need to be added to Maki.
 - amenity='drinking_water'   
 - amenity='food_court   
 - amenity='restaurant' (Eastern)
-- amenity='ice_cream'    
+- amenity='ice_cream'
+- Fitness Center
 
 ### Art/Culture
 
@@ -78,14 +82,15 @@ These symbols need to be added to Maki.
     
 - tourism='alpin_hut'   
 - tourism='attraction'   
-- tourism='caravan_site'   
+- tourism='caravan_site' (RV park)
 - tourism='chalet'   
 - tourism='guest_house'   
 - tourism='hostel'   
 - tourism='information'   
 - tourism='picnic_site'   
 - tourism='theme_park'   
-- tourism='viewpoint'   
+- tourism='viewpoint'
+- trailhead
 
 ### Historic
     
@@ -126,6 +131,7 @@ These symbols need to be added to Maki.
 - leisure='slipway'
 - leisure='water_park'
 - leisure='foosball'
+- stadium
 
 ### Miscellaneous buildings / structures
 
@@ -141,6 +147,7 @@ These symbols need to be added to Maki.
 - man_made='water_tower'
 - man_made='water_well'
 - man_made='windmill'
+- Radio Beacon (man_made=tower)
 
 ### Emergency
 
