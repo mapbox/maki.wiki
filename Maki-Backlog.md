@@ -24,6 +24,10 @@ These symbols need to be added to Maki.
 - Boat Ramp (leisure=slipway)
 - barrier=toll_booth
 - tunnel
+- ship='container ship'
+- ship='tanker ship'
+- ship='tugboat'
+- ship='cruise liner'
 
 ### Financial
     
@@ -109,7 +113,9 @@ These symbols need to be added to Maki.
 - military='barracks'   
 - military='danger_area'   
 - military='range'   
-- military='naval_base'   
+- military='naval_base'
+- military='drone'
+- military='helicopter'   
 
 ### Natural
 
@@ -143,12 +149,25 @@ These symbols need to be added to Maki.
 - Radio Beacon (man_made=tower)
 
 ### Emergency
-
+- building='emergency lodging'
+- building='emergency medical'
+- building='emergency food & water supplies'
 - building='collapsed'
 - emergency='ambulance station'
 - emergency='fire_extinguisher'
 - emergency='fire_hydrant'
 - emergency='phone'
+- emergency='death-human'
+- emergency='illness-human'
+- emergency='illness-animal'
+- emergency='crime'
+- emergency='rioting'
+- emergency='hazardous waste'
+- emergency='power outage'
+- emergency='contaminated water'
+- emergency='bridge out'
+- emergency='road blocked'
+- emergency='downed power lines'
 - Construction
 - Oil
 - Tsunami
