@@ -14,13 +14,10 @@ These symbols need to be added to Maki.
 
 ### Transportation
     
-- amenity='bicycle_parking'   
-- amenity='bicycle_rental'   
 - amenity='car_rental'   
 - amenity='car_sharing'   
 - amenity='car_wash'
 - amenity='ev_charging'    
-- amenity='ferry_terminal'   
 - amenity='grit_bin'   
 - amenity='taxi'   
 - parking lot (Latin America)
@@ -135,13 +132,9 @@ These symbols need to be added to Maki.
 
 ### Miscellaneous buildings / structures
 
-- building='apartments'
-- building='commercial'
 - building='farm'
 - building='greenhouse'
 - building='hut'
-- building='industrial'
-- building='office'
 - man_made='lighthouse'
 - man_made='petroleum_well'
 - man_made='water_tower'
@@ -157,7 +150,6 @@ These symbols need to be added to Maki.
 - emergency='fire_hydrant'
 - emergency='phone'
 - Construction
-- Factory
 - Oil
 - Tsunami
 - Flooding
