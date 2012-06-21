@@ -56,6 +56,7 @@ These symbols need to be added to Maki.
 - amenity='nightclub'   
 - amenity='stripclub'   
 - amenity='studio'   
+- music
 
 ### Public Buildings
 
