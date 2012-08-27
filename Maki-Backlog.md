@@ -1,5 +1,7 @@
 These symbols need to be added to Maki.
 
+- wheelchair=yes
+
 ### Education
     
 - amenity='kindergarten'
