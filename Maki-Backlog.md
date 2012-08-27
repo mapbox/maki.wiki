@@ -1,7 +1,5 @@
 These symbols need to be added to Maki.
 
-- wheelchair=yes
-
 ### Education
     
 - amenity='kindergarten'
@@ -15,7 +13,8 @@ These symbols need to be added to Maki.
 - amenity='veterinary'
 
 ### Transportation
-    
+
+- wheelchair=yes 
 - amenity='car_rental'   
 - amenity='car_sharing'   
 - amenity='car_wash'
