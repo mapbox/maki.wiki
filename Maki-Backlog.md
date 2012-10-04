@@ -78,7 +78,6 @@ These symbols need to be added to Maki.
 - amenity='telephone'   
 - amenity='toilets'   
 - amenity='vending_machine'   
-- amenity='waste_basket'   
 - amenity='waste_disposal'   
 
 ### Tourism
