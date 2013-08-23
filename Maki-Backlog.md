@@ -47,6 +47,7 @@ These symbols need to be added to Maki.
 - amenity='food_court   
 - amenity='restaurant' (Eastern)
 - amenity='ice_cream'
+- shop='farm' (using an apple)
 - Fitness Center
 
 ### Art/Culture
@@ -68,6 +69,7 @@ These symbols need to be added to Maki.
 - amenity='place_of_worship' religion='hindu'
 - amenity='place_of_worship' religion='sikhism'   
 - amenity='public_building'   
+- amenity='ranger_station'
 
 ### Public Facilities
     
@@ -190,3 +192,14 @@ These symbols need to be added to Maki.
 - power='generator' generator:source='tidal'
 - power='generator' generator:source='geothermal'
 - power='generator' generator:source='nuclear'
+
+### General Symbols
+
+- fruit
+- vegetables
+- binoculars 
+- wildlife
+- child
+- adult
+- dog
+- cat
