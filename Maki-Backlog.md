@@ -18,6 +18,7 @@ These symbols need to be added to Maki.
 ### Transportation
 
 - wheelchair=yes 
+- aerialway='station'
 - amenity='car_rental'   
 - amenity='car_sharing'   
 - amenity='car_wash'
@@ -32,6 +33,9 @@ These symbols need to be added to Maki.
 - ship='tanker ship'
 - ship='tugboat'
 - ship='cruise liner'
+- railway='station'
+- railway='subway_entrance'
+- railway='tram_stop' 
 
 ### Financial
     
