@@ -50,6 +50,8 @@ These symbols need to be added to Maki.
 ### Commercial
     
 - amenity='bbq'   
+- 
+- amenity='biergarten'
 - amenity='drinking_water'   
 - amenity='food_court   
 - amenity='restaurant' (Eastern)
