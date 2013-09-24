@@ -56,6 +56,7 @@ These symbols need to be added to Maki.
 ### Art/Culture
 
 - amenity='architect_office'   
+- amenity='artwork'
 - amenity='community_centre'   
 - amenity='fountain'   
 - amenity='nightclub'   
@@ -87,7 +88,7 @@ These symbols need to be added to Maki.
 
 ### Tourism
     
-- tourism='alpin_hut'   
+- tourism='alpin_hut
 - tourism='attraction'   
 - tourism='caravan_site' (RV park)
 - tourism='chalet'   
@@ -125,6 +126,7 @@ These symbols need to be added to Maki.
 
 ### Natural
 
+- natural='beach' 
 - natural='cave_entrance'
 - natural='peak'   
 - natural='spring'   
