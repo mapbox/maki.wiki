@@ -8,6 +8,9 @@ These symbols need to be added to Maki.
     
 - amenity='baby_hatch'
 - amenity='dentist'
+- amenity='doctors' 
+- shop='hearing_aids' 
+- shop='medical_supply' 
 - amenity='nursing_home'
 - amenity='social_facility' *vague*
 - amenity='veterinary'
