@@ -62,6 +62,7 @@ These symbols need to be added to Maki.
 
 - amenity='architect_office'   
 - amenity='artwork'
+- amenity='brothel'
 - amenity='community_centre'   
 - amenity='fountain'   
 - amenity='nightclub'   
