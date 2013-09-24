@@ -55,7 +55,32 @@ These symbols need to be added to Maki.
 - amenity='food_court   
 - amenity='restaurant' (Eastern)
 - amenity='ice_cream'
+- shop='clothes'
+- shop='computer' 
+- shop='department_store'
+- shop='electronics'
 - shop='farm' (using an apple)
+- shop='furniture' 
+- shop='hairdresser' 
+- shop='hardware'
+- shop='laundry'
+- shop='kiosk'
+- shop='optician' 
+- shop='shoes'
+- shop='chemist' 
+- shop='stationery' 
+- shop='video'
+- shop='second_hand' 
+- shop='photo' 
+- shop='deli' 
+- shop='confectionery'
+- shop='beauty'
+- shop='jewelry'
+- shop='gift'
+- shop='toys'
+- shop='travel_agency'
+- shop='outdoor'
+- shop='fabric'
 - Fitness Center
 
 ### Art/Culture
