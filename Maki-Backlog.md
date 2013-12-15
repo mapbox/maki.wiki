@@ -165,7 +165,6 @@ These symbols need to be added to Maki.
 
 ### Leisure
 
-- leisure='dog_park'
 - leisure='ice_rink'
 - leisure='marina'
 - leisure='miniature_golf'
