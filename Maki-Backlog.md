@@ -36,6 +36,11 @@ These symbols need to be added to Maki.
 - railway='station'
 - railway='subway_entrance'
 - railway='tram_stop' 
+- amenity='bicycle_repair_stand' (bike with tool over it)
+- amenity='bicycle_rental' (bike with key)
+- amenity='bicycle_share' (bike with padlock)
+- amenity='bicycle_shop' (bike in a shop shape)
+- amenity='bicycle_locker' (bike with lock over it)
 
 ### Financial
     
